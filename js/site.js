@@ -1,12 +1,12 @@
-import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=17';
-import { DE } from './de.js?v=1';
+import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=18';
+import { DE } from './de.js?v=2';
 
 const STRINGS = {
   en: {
     navWork: 'Projects', navLabs: 'Simulators', navBench: 'Hardware', navExp: 'Experience',
     eyebrow: 'Hardware · mobile · automation · artificial intelligence · web',
     heroTitle: 'I build things that <em>sense</em>, <em>move</em> and end up in your hands.',
-    heroLead: 'Hardware, mobile apps, automation, AI and the web: from a doorbell you feel on your wrist to a reading app on your phone and PLC programs that drive elevators and cranes. These are the projects I\'ve built so far, most of them ready to try.',
+    heroLead: 'Hardware, mobile apps, automation, AI, genetics and biometrics: from a doorbell that recognizes faces and buzzes your wrist to a site that reads ancestry from raw DNA and PLC programs that drive elevators and cranes. These are the projects I\'ve built so far, most of them ready to try.',
     ctaWork: 'See the projects', ctaLabs: 'Try a simulator',
     statProjects: 'projects', statInd: 'year in industry', statYears: 'years building',
     liveChip: 'Ready to try',
@@ -26,7 +26,7 @@ const STRINGS = {
     navWork: 'Proyectos', navLabs: 'Simuladores', navBench: 'Hardware', navExp: 'Experiencia',
     eyebrow: 'Hardware · móvil · automatización · inteligencia artificial · web',
     heroTitle: 'Construyo cosas que <em>sienten</em>, se <em>mueven</em> y llegan a tus manos.',
-    heroLead: 'Hardware, apps móviles, automatización, IA y web: desde un timbre que sentís en la muñeca hasta una app de lectura en tu celular y programas de PLC que manejan ascensores y grúas. Estos son los proyectos que hice hasta ahora, la mayoría listos para probar.',
+    heroLead: 'Hardware, apps móviles, automatización, IA, genética y biometría: desde un timbre que reconoce caras y te avisa en la muñeca hasta un sitio que lee la ascendencia en el ADN crudo y programas de PLC que manejan ascensores y grúas. Estos son los proyectos que hice hasta ahora, la mayoría listos para probar.',
     ctaWork: 'Ver los proyectos', ctaLabs: 'Probar un simulador',
     statProjects: 'proyectos', statInd: 'año en la industria', statYears: 'años construyendo',
     liveChip: 'Listos para probar',
@@ -46,7 +46,7 @@ const STRINGS = {
     navWork: 'Projekte', navLabs: 'Simulatoren', navBench: 'Hardware', navExp: 'Erfahrung',
     eyebrow: 'Hardware · Mobile · Automatisierung · Künstliche Intelligenz · Web',
     heroTitle: 'Ich baue Dinge, die <em>fühlen</em>, sich <em>bewegen</em> und in deinen Händen landen.',
-    heroLead: 'Hardware, mobile Apps, Automatisierung, KI und das Web: von einer Türklingel, die man am Handgelenk spürt, über eine Lese-App auf dem Handy bis zu SPS-Programmen, die Aufzüge und Krane steuern. Das sind die Projekte, die ich bisher gebaut habe, die meisten davon zum Ausprobieren.',
+    heroLead: 'Hardware, mobile Apps, Automatisierung, KI, Genetik und Biometrie: von einer Türklingel, die Gesichter erkennt und dir am Handgelenk Bescheid gibt, über eine Website, die Herkunft aus DNA-Rohdaten liest, bis zu SPS-Programmen, die Aufzüge und Krane steuern. Das sind die Projekte, die ich bisher gebaut habe, die meisten davon zum Ausprobieren.',
     ctaWork: 'Zu den Projekten', ctaLabs: 'Simulator ausprobieren',
     statProjects: 'Projekte', statInd: 'Jahr in der Industrie', statYears: 'Jahre Erfahrung',
     liveChip: 'Zum Ausprobieren',

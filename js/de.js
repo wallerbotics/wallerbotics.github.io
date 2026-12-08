@@ -9,13 +9,14 @@ export const DE = {
   'Hardware & firmware': 'Hardware & Firmware',
   'Bioinformatics': 'Bioinformatik',
   'Biotech': 'Biotechnologie',
+  'Domotics': 'Hausautomation',
   'Automation': 'Automatisierung',
   'Robotics': 'Robotik',
 
   // SenseBell
-  'Smart doorbell + haptic wristband': 'Smarte Türklingel + haptisches Armband',
-  'A doorbell that recognizes who is at the door and tells you with a vibration on your wrist. The camera identifies the visitor, the system assigns a priority and the wristband vibrates with a different pattern for each level.':
-    'Eine Türklingel, die erkennt, wer vor der Tür steht, und es dir mit einer Vibration am Handgelenk mitteilt. Die Kamera identifiziert den Besuch, das System vergibt eine Priorität und das Armband vibriert für jede Stufe in einem anderen Muster.',
+  'Smart-home doorbell + haptic wristband': 'Smart-Home-Türklingel + haptisches Armband',
+  'A domotics doorbell for the smart home that recognizes who is at the door and tells you with a vibration on your wrist. The camera identifies the visitor by their face, the system assigns a priority and the wristband vibrates with a different pattern for each level, so the house can let you know even when you can\'t hear it.':
+    'Eine Türklingel für das Smart Home, die erkennt, wer vor der Tür steht, und es dir mit einer Vibration am Handgelenk mitteilt. Die Kamera erkennt den Besuch am Gesicht, das System vergibt eine Priorität und das Armband vibriert für jede Stufe in einem anderen Muster, damit dich das Haus auch dann erreicht, wenn du es nicht hörst.',
   'Mobile app': 'Mobile App',
   'ESP firmware': 'ESP-Firmware',
   'Face recognition': 'Gesichtserkennung',
