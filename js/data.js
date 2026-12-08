@@ -10,6 +10,7 @@ export const FILTERS = [
   { id: 'ecommerce', label: ['E-commerce', 'E-commerce'] },
   { id: 'ai', label: ['AI', 'IA'] },
   { id: 'iot', label: ['IoT', 'IoT'] },
+  { id: 'domotics', label: ['Domotics', 'Domótica'] },
   { id: 'hardware', label: ['Hardware & firmware', 'Hardware y firmware'] },
   { id: 'bio', label: ['Bioinformatics', 'Bioinformática'] },
   { id: 'health', label: ['Biotech', 'Biotecnología'] },
@@ -19,14 +20,14 @@ export const FILTERS = [
 
 export const FEATURED = [
   {
-    id: 'sensebell', year: '2025', cats: ['iot', 'ai', 'hardware', 'mobile'], carousel: true, img: 'img/sensebell.jpg?v=2', accent: '#2dd4bf',
+    id: 'sensebell', year: '2025', cats: ['iot', 'domotics', 'ai', 'hardware', 'mobile'], carousel: true, img: 'img/sensebell.jpg?v=2', accent: '#2dd4bf',
     title: 'SenseBell',
-    kicker: ['Smart doorbell + haptic wristband', 'Timbre inteligente + pulsera háptica'],
+    kicker: ['Smart-home doorbell + haptic wristband', 'Timbre domótico + pulsera háptica'],
     desc: [
-      'A doorbell that recognizes who is at the door and tells you with a vibration on your wrist. The camera identifies the visitor, the system assigns a priority and the wristband vibrates with a different pattern for each level.',
-      'Un timbre que reconoce quién está en la puerta y te avisa con una vibración en la muñeca. La cámara identifica a la visita, el sistema le asigna una prioridad y la pulsera vibra con un patrón distinto para cada nivel.',
+      'A domotics doorbell for the smart home that recognizes who is at the door and tells you with a vibration on your wrist. The camera identifies the visitor by their face, the system assigns a priority and the wristband vibrates with a different pattern for each level, so the house can let you know even when you can\'t hear it.',
+      'Un timbre domótico para la casa inteligente que reconoce quién está en la puerta y te avisa con una vibración en la muñeca. La cámara identifica a la visita por su cara, el sistema le asigna una prioridad y la pulsera vibra con un patrón distinto para cada nivel, así la casa te avisa aunque no la escuches.',
     ],
-    tags: ['ESP32', 'ESP8266', 'Python', 'OpenCV', 'Firebase', 'React Native'],
+    tags: [['Domotics', 'Domótica'], 'ESP32', 'ESP8266', 'Python', 'OpenCV', 'Firebase', 'React Native'],
     site: PAGES + 'sense-bell-site/', code: GH + 'sense-bell',
     parts: [
       { name: ['Mobile app', 'App móvil'], repo: 'sense-bell' },
