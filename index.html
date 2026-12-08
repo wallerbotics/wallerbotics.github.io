@@ -16,7 +16,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=7">
+<link rel="stylesheet" href="css/site.css?v=8">
 </head>
 <body>
 <div class="bg" aria-hidden="true"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><i class="grid"></i></div>
@@ -83,8 +83,14 @@
     <article class="job reveal">
       <div class="job-logo"><img src="img/nimble-icon.png" alt="Nimble Robotics" width="256" height="256"></div>
       <div class="job-body">
-        <div class="job-top"><div><h3>Nimble Robotics</h3><p class="job-role" data-i18n="expRole"></p></div><span class="job-when" data-i18n="expWhen"></span></div>
-        <p class="job-place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0113 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>San Francisco, California</span></p>
+        <div class="job-top">
+          <div class="job-head">
+            <h3>Nimble Robotics</h3>
+            <span class="job-role" data-i18n="expRole"></span>
+            <span class="job-place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0113 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>San Francisco, California</span>
+          </div>
+          <span class="job-when" data-i18n="expWhen"></span>
+        </div>
         <p class="job-text" data-i18n="expText"></p>
         <ul class="tags" id="expTags"></ul>
       </div>
