@@ -222,3 +222,22 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:700;margin-top:10px}
 .job-when{font:500 13px 'JetBrains Mono',monospace;color:var(--muted);padding:6px 12px;border-radius:99px;border:1px solid var(--line-2);white-space:nowrap}
 .job-text{color:var(--muted);margin-top:14px;max-width:760px}
 @media (max-width:640px){.exp{margin-top:90px}.job{flex-direction:column;gap:18px;padding:22px 20px}.job h3{font-size:24px}}
+
+/* currently at (hero) */
+.stats li.now{gap:6px;padding-left:40px;border-left:1px solid var(--line)}
+.stats li.now>span:first-child{font:500 12px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
+.stats li.now a{display:block;width:max-content;transition:opacity .2s}
+.stats li.now a:hover{opacity:.8}
+.stats li.now img{height:26px;width:auto}
+.stats .where{display:inline-flex;align-items:center;gap:5px;color:var(--mint);font-size:13.5px;font-weight:500}
+.where svg,.job-place svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+/* experience logo + place */
+.job-logo{flex:none;width:150px;height:76px;display:grid;place-items:center;border-radius:18px;background:linear-gradient(135deg,rgba(125,249,212,.12),rgba(169,139,255,.14));border:1px solid var(--line-2)}
+.job-logo img{width:104px;height:auto}
+.job-place{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:6px 12px 6px 10px;border-radius:99px;background:rgba(125,249,212,.1);color:var(--mint);font-weight:600;font-size:14px}
+.job-place svg{width:16px;height:16px}
+@media (max-width:640px){
+  .stats{grid-template-columns:1fr 1fr}
+  .stats li.now{grid-column:1/-1;padding-left:0;border-left:0;padding-top:16px;border-top:1px solid var(--line)}
+  .job-logo{width:130px;height:64px}
+}
