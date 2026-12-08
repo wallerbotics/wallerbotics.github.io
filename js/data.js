@@ -12,7 +12,7 @@ export const FILTERS = [
   { id: 'iot', label: ['IoT', 'IoT'] },
   { id: 'hardware', label: ['Hardware & firmware', 'Hardware y firmware'] },
   { id: 'bio', label: ['Bioinformatics', 'Bioinformática'] },
-  { id: 'health', label: ['Health & biotech', 'Salud y biotecnología'] },
+  { id: 'health', label: ['Biotech', 'Biotecnología'] },
   { id: 'automation', label: ['Automation', 'Automatización'] },
   { id: 'robotics', label: ['Robotics', 'Robótica'] },
 ];
