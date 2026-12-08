@@ -1,4 +1,4 @@
-import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js';
+import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=3';
 
 const STRINGS = {
   en: {
@@ -60,7 +60,33 @@ const GHI = '<svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M
 const t = (k) => STRINGS[lang][k];
 const catLabel = (c) => L(FILTERS.find((f) => f.id === c).label);
 
+function labsCard(p) {
+  const sub = (x) => `<div class="sub" style="--accent:${x.accent}">
+      <a class="thumb" href="${x.site}" tabindex="-1" aria-hidden="true"><img src="${x.img}" alt="" loading="lazy" width="960" height="504"></a>
+      <div class="sub-body">
+        <h4><a href="${x.site}">${esc(L(x.title))}</a></h4>
+        <p class="kicker">${esc(L(x.kicker))}</p>
+        <p class="desc">${esc(L(x.desc))}</p>
+        <ul class="tags">${x.tags.map((y) => `<li>${esc(L(y))}</li>`).join('')}</ul>
+        <div class="parts"><span>${t('parts')}</span><ul>${x.parts.map((y) => `<li><a href="${GH_BASE}${y.repo}" target="_blank" rel="noreferrer">${esc(L(y.name))}</a></li>`).join('')}</ul></div>
+        <div class="actions">
+          <a class="btn primary small" href="${x.site}">${t('open')}${ARROW}</a>
+          <a class="btn small" href="${x.code}" target="_blank" rel="noreferrer">${GHI}${t('code')}</a>
+        </div>
+      </div>
+    </div>`;
+  return `<article class="card wide reveal" style="--accent:${p.accent}">
+    <div class="wide-head">
+      <div class="meta"><span class="year">${p.year}</span>${p.cats.map((c) => `<span class="cat">${esc(catLabel(c))}</span>`).join('')}${p.isNew ? `<span class="new">${t('isNew')}</span>` : ''}</div>
+      <h3>${esc(L(p.title))}</h3>
+      <p class="kicker">${esc(L(p.kicker))}</p>
+    </div>
+    <div class="subs">${p.subs.map(sub).join('')}</div>
+  </article>`;
+}
+
 function card(p, i) {
+  if (p.subs) return labsCard(p);
   const parts = p.parts ? `<div class="parts"><span>${t('parts')}</span><ul>${p.parts.map((x) => `<li><a href="${GH_BASE}${x.repo}" target="_blank" rel="noreferrer">${esc(L(x.name))}</a></li>`).join('')}</ul></div>` : '';
   return `<article class="card reveal" style="--accent:${p.accent};--i:${i % 2}">
     <a class="thumb" href="${p.site}" tabindex="-1" aria-hidden="true"><img src="${p.img}" alt="" loading="lazy" width="960" height="504"></a>
@@ -123,6 +149,6 @@ $('filters').addEventListener('click', (e) => {
   document.querySelectorAll('#cards .reveal, #mini .reveal').forEach((el) => el.classList.add('in'));
 });
 
-$('statProjects').textContent = FEATURED.length + BENCH.length;
+$('statProjects').textContent = FEATURED.reduce((n, p) => n + (p.subs ? p.subs.length : 1), 0) + BENCH.length;
 $('year').textContent = new Date().getFullYear();
 render();

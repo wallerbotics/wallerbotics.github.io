@@ -206,3 +206,24 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:700;margin-top:10px}
   .eyebrow{font-size:11.5px}
   .filters button{padding:0 11px;font-size:13px}
 }
+
+/* wide card: the two simulators together */
+.card.wide{grid-column:1/-1;--i:0}
+.wide-head{padding:28px 30px 4px}
+.wide-head h3{font-size:30px}
+.subs{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:20px 22px 22px}
+.sub{display:flex;flex-direction:column;border-radius:18px;border:1px solid var(--line);background:rgba(11,13,20,.45);overflow:hidden;transition:border-color .35s}
+.sub:hover{border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
+.sub .thumb img{transition:transform .8s var(--ease)}
+.sub:hover .thumb img{transform:scale(1.035)}
+.card.wide:hover .thumb img{transform:none}
+.card.wide .sub:hover .thumb img{transform:scale(1.035)}
+.sub-body{display:flex;flex-direction:column;flex:1;padding:20px 22px 22px}
+.sub h4{font:700 23px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em}
+.sub h4 a{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .35s var(--ease)}
+.sub h4 a:hover{background-size:100% 2px}
+.card.wide .kicker{color:var(--accent)}
+.card.wide .wide-head .kicker{color:var(--muted)}
+.card.wide::before{background:linear-gradient(120deg,rgba(255,178,0,.7),transparent 35%,transparent 65%,rgba(46,230,168,.7))}
+@media (max-width:960px){.subs{grid-template-columns:1fr}}
+@media (max-width:640px){.wide-head{padding:22px 20px 0}.wide-head h3{font-size:25px}.subs{padding:16px 12px 12px;gap:14px}.sub-body{padding:18px}}

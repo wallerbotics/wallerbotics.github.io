@@ -31,33 +31,6 @@ export const FEATURED = [
     ],
   },
   {
-    id: 'plc', year: '2026', cats: ['automation'], img: 'img/plc.jpg', accent: '#ffb200', isNew: true,
-    title: 'PLC Lab',
-    kicker: ['IDEC and Siemens simulator', 'Simulador IDEC y Siemens'],
-    desc: [
-      'My IDEC WindLDR and Siemens STEP 7 programs running live in the browser, each one wired to an animated machine: elevators, a crane with an electromagnet and a bottling line. Simulating them turned up real bugs, with an optional fix you can try.',
-      'Mis programas de IDEC WindLDR y Siemens STEP 7 corriendo en vivo en el navegador, cada uno conectado a una máquina animada: ascensores, una grúa con electroimán y una línea de envasado. Al simularlos aparecieron errores reales, con una corrección opcional para probar.',
-    ],
-    tags: ['Ladder', 'IDEC', 'Siemens S7', 'JavaScript', 'SVG'],
-    site: PAGES + 'plc-lab/', code: GH + 'plc-lab',
-    parts: [
-      { name: ['IDEC programs', 'Programas IDEC'], repo: 'plc-ladder' },
-      { name: ['STEP 7 project', 'Proyecto STEP 7'], repo: 'siemensSTEP7' },
-    ],
-  },
-  {
-    id: 'pic16', year: '2026', cats: ['automation'], img: 'img/pic16.jpg', accent: '#2ee6a8', isNew: true,
-    title: 'PIC16 Lab',
-    kicker: ['PIC16F84A assembler and simulator', 'Ensamblador y simulador del PIC16F84A'],
-    desc: [
-      'Write, assemble and run PIC Assembly in the browser. It encodes the real 14-bit opcodes, runs cycle by cycle at 4 MHz and shows registers, the stack, RAM and the LEDs on PORTB, with breakpoints and step-by-step execution.',
-      'Escribí, ensamblá y corré Assembly de PIC en el navegador. Codifica los opcodes reales de 14 bits, ejecuta ciclo a ciclo a 4 MHz y muestra los registros, la pila, la RAM y los LEDs del PORTB, con breakpoints y ejecución paso a paso.',
-    ],
-    tags: ['Assembly', 'PIC16F84A', 'JavaScript'],
-    site: PAGES + 'pic16-lab/', code: GH + 'pic16-lab',
-    parts: [{ name: ['Original .asm programs', 'Programas .asm originales'], repo: 'microcontroladores' }],
-  },
-  {
     id: 'crucible', year: '2026', cats: ['web', 'iot'], img: 'img/crucible.jpg', accent: '#ff5a2a',
     title: 'Crucible',
     kicker: ['What a face can and can\'t tell', 'Lo que una cara puede y no puede decir'],
@@ -67,6 +40,40 @@ export const FEATURED = [
     ],
     tags: ['Computer vision', 'ONNX', 'MediaPipe', 'JavaScript'],
     site: PAGES + 'crucible-site/', code: null,
+  },
+  {
+    id: 'labs', year: '2026', cats: ['automation'], accent: '#ffb200', isNew: true, wide: true,
+    title: ['Automation simulators', 'Simuladores de automatización'],
+    kicker: ['PLC ladder and PIC Assembly, running live', 'Ladder de PLC y Assembly de PIC, en vivo'],
+    subs: [
+      {
+        id: 'plc', img: 'img/plc.jpg', accent: '#ffb200',
+        title: 'PLC Lab',
+        kicker: ['IDEC and Siemens simulator', 'Simulador IDEC y Siemens'],
+        desc: [
+          'My IDEC WindLDR and Siemens STEP 7 programs running live in the browser, each one wired to an animated machine: elevators, a crane with an electromagnet and a bottling line. Simulating them turned up real bugs, with an optional fix you can try.',
+          'Mis programas de IDEC WindLDR y Siemens STEP 7 corriendo en vivo en el navegador, cada uno conectado a una máquina animada: ascensores, una grúa con electroimán y una línea de envasado. Al simularlos aparecieron errores reales, con una corrección opcional para probar.',
+        ],
+        tags: ['Ladder', 'IDEC', 'Siemens S7', 'JavaScript', 'SVG'],
+        site: PAGES + 'plc-lab/', code: GH + 'plc-lab',
+        parts: [
+          { name: ['IDEC programs', 'Programas IDEC'], repo: 'plc-ladder' },
+          { name: ['STEP 7 project', 'Proyecto STEP 7'], repo: 'siemensSTEP7' },
+        ],
+      },
+      {
+        id: 'pic16', img: 'img/pic16.jpg', accent: '#2ee6a8',
+        title: 'PIC16 Lab',
+        kicker: ['PIC16F84A assembler and simulator', 'Ensamblador y simulador del PIC16F84A'],
+        desc: [
+          'Write, assemble and run PIC Assembly in the browser. It encodes the real 14-bit opcodes, runs cycle by cycle at 4 MHz and shows registers, the stack, RAM and the LEDs on PORTB, with breakpoints and step-by-step execution.',
+          'Escribí, ensamblá y corré Assembly de PIC en el navegador. Codifica los opcodes reales de 14 bits, ejecuta ciclo a ciclo a 4 MHz y muestra los registros, la pila, la RAM y los LEDs del PORTB, con breakpoints y ejecución paso a paso.',
+        ],
+        tags: ['Assembly', 'PIC16F84A', 'JavaScript'],
+        site: PAGES + 'pic16-lab/', code: GH + 'pic16-lab',
+        parts: [{ name: ['Original .asm programs', 'Programas .asm originales'], repo: 'microcontroladores' }],
+      },
+    ],
   },
   {
     id: 'minerva', year: '2021', cats: ['web'], img: 'img/minerva.jpg', accent: '#8b5cf6',
