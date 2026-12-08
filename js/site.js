@@ -1,0 +1,128 @@
+import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js';
+
+const STRINGS = {
+  en: {
+    navWork: 'Projects', navLabs: 'Simulators', navBench: 'Hardware',
+    eyebrow: 'Hardware · automation · web',
+    heroTitle: 'I build things that <em>sense</em>, <em>move</em> and run in your browser.',
+    heroLead: 'From a doorbell you feel on your wrist to PLC programs driving virtual elevators. These are the projects I\'ve built so far, most of them live and ready to try.',
+    ctaWork: 'See the projects', ctaLabs: 'Try a simulator',
+    statProjects: 'projects', statSims: 'live simulators', statYears: 'years building',
+    liveChip: 'Live in the browser',
+    labsEyebrow: 'New', labsTitle: 'My automation coursework, running live',
+    labsText: 'Ladder programs and PIC Assembly usually stay as files nobody can open. These two simulators run the originals in the browser, so you can press the buttons and watch them work.',
+    labPlc: 'IDEC and Siemens ladder with animated machines', labPic: 'PIC16F84A assembler and simulator',
+    workEyebrow: 'Projects', workTitle: 'Selected work',
+    benchEyebrow: 'On the workbench', benchTitle: 'Hardware and robotics',
+    benchText: 'Smaller builds with motors, sensors and LEDs. The code is on GitHub.',
+    open: 'Open site', code: 'Code', parts: 'Repos in this project', isNew: 'New',
+    empty: 'Nothing here for this filter.',
+    footBig: 'Want to see how something works? Everything is on GitHub.',
+  },
+  es: {
+    navWork: 'Proyectos', navLabs: 'Simuladores', navBench: 'Hardware',
+    eyebrow: 'Hardware · automatización · web',
+    heroTitle: 'Construyo cosas que <em>sienten</em>, se <em>mueven</em> y corren en tu navegador.',
+    heroLead: 'Desde un timbre que sentís en la muñeca hasta programas de PLC que manejan ascensores virtuales. Estos son los proyectos que hice hasta ahora, la mayoría en línea y listos para probar.',
+    ctaWork: 'Ver los proyectos', ctaLabs: 'Probar un simulador',
+    statProjects: 'proyectos', statSims: 'simuladores en vivo', statYears: 'años construyendo',
+    liveChip: 'En vivo en el navegador',
+    labsEyebrow: 'Nuevo', labsTitle: 'Mis trabajos de automatización, funcionando',
+    labsText: 'Los programas ladder y el Assembly de PIC suelen quedar como archivos que nadie puede abrir. Estos dos simuladores corren los originales en el navegador: apretás los botones y los ves funcionar.',
+    labPlc: 'Ladder de IDEC y Siemens con máquinas animadas', labPic: 'Ensamblador y simulador del PIC16F84A',
+    workEyebrow: 'Proyectos', workTitle: 'Trabajos destacados',
+    benchEyebrow: 'En el banco de trabajo', benchTitle: 'Hardware y robótica',
+    benchText: 'Proyectos más chicos con motores, sensores y LEDs. El código está en GitHub.',
+    open: 'Abrir sitio', code: 'Código', parts: 'Repos de este proyecto', isNew: 'Nuevo',
+    empty: 'No hay nada para este filtro.',
+    footBig: '¿Querés ver cómo funciona algo? Todo está en GitHub.',
+  },
+};
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const stored = localStorage.getItem('wb-lang');
+const params = new URLSearchParams(location.search).get('lang');
+let lang = params === 'es' || params === 'en' ? params : stored === 'es' ? 'es' : 'en';
+let filter = 'all';
+const L = (v) => (Array.isArray(v) ? v[lang === 'es' ? 1 : 0] : v);
+
+const ICONS = {
+  arm: '<path d="M8 34h16M16 34v-6M16 28l-4-10 10-6 8 6M30 18l4 4"/><circle cx="12" cy="18" r="2.6"/><circle cx="22" cy="12" r="2.6"/><circle cx="30" cy="18" r="2.6"/>',
+  stepper: '<circle cx="20" cy="20" r="12"/><circle cx="20" cy="20" r="4"/><path d="M20 8v4M20 28v4M8 20h4M28 20h4M11.5 11.5l2.8 2.8M25.7 25.7l2.8 2.8M11.5 28.5l2.8-2.8M25.7 14.3l2.8-2.8"/>',
+  sonar: '<path d="M8 20h6"/><path d="M18 13a10 10 0 010 14M23 9a16 16 0 010 22M28 5a22 22 0 010 30"/>',
+  rgb: '<circle cx="15" cy="16" r="7"/><circle cx="25" cy="16" r="7"/><circle cx="20" cy="25" r="7"/>',
+};
+const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>';
+const GHI = '<svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg>';
+
+const t = (k) => STRINGS[lang][k];
+const catLabel = (c) => L(FILTERS.find((f) => f.id === c).label);
+
+function card(p, i) {
+  const parts = p.parts ? `<div class="parts"><span>${t('parts')}</span><ul>${p.parts.map((x) => `<li><a href="${GH_BASE}${x.repo}" target="_blank" rel="noreferrer">${esc(L(x.name))}</a></li>`).join('')}</ul></div>` : '';
+  return `<article class="card reveal" style="--accent:${p.accent};--i:${i % 2}">
+    <a class="thumb" href="${p.site}" tabindex="-1" aria-hidden="true"><img src="${p.img}" alt="" loading="lazy" width="960" height="504"></a>
+    <div class="body">
+      <div class="meta"><span class="year">${p.year}</span>${p.cats.map((c) => `<span class="cat">${esc(catLabel(c))}</span>`).join('')}${p.isNew ? `<span class="new">${t('isNew')}</span>` : ''}</div>
+      <h3><a href="${p.site}">${esc(L(p.title))}</a></h3>
+      <p class="kicker">${esc(L(p.kicker))}</p>
+      <p class="desc">${esc(L(p.desc))}</p>
+      <ul class="tags">${p.tags.map((x) => `<li>${esc(L(x))}</li>`).join('')}</ul>
+      ${parts}
+      <div class="actions">
+        <a class="btn primary small" href="${p.site}">${t('open')}${ARROW}</a>
+        ${p.code ? `<a class="btn small" href="${p.code}" target="_blank" rel="noreferrer">${GHI}${t('code')}</a>` : ''}
+      </div>
+    </div>
+  </article>`;
+}
+
+function mini(p, i) {
+  return `<a class="mcard reveal" href="${p.code}" target="_blank" rel="noreferrer" style="--accent:${p.accent};--i:${i % 4}">
+    <span class="mico"><svg viewBox="0 0 40 40" aria-hidden="true">${ICONS[p.icon]}</svg></span>
+    <div class="meta"><span class="year">${p.year}</span>${p.cats.map((c) => `<span class="cat">${esc(catLabel(c))}</span>`).join('')}</div>
+    <h3>${esc(L(p.title))}</h3>
+    <p class="desc">${esc(L(p.desc))}</p>
+    <ul class="tags">${p.tags.map((x) => `<li>${esc(L(x))}</li>`).join('')}</ul>
+    <span class="mlink">${GHI}${t('code')}${ARROW}</span>
+  </a>`;
+}
+
+const match = (p) => filter === 'all' || p.cats.includes(filter);
+
+function render() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll('[data-i18n-html]').forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); });
+  document.querySelectorAll('#lang [data-l]').forEach((el) => el.classList.toggle('on', el.dataset.l === lang));
+  $('lang').setAttribute('aria-label', lang === 'es' ? 'Switch to English' : 'Cambiar a español');
+  $('filters').setAttribute('aria-label', lang === 'es' ? 'Filtrar proyectos' : 'Filter projects');
+  $('filters').innerHTML = FILTERS.map((f) => `<button type="button" data-f="${f.id}" aria-pressed="${f.id === filter}">${esc(L(f.label))}</button>`).join('');
+  const feat = FEATURED.filter(match), bench = BENCH.filter(match);
+  $('cards').innerHTML = feat.map(card).join('');
+  $('mini').innerHTML = bench.map(mini).join('');
+  $('cards').hidden = !feat.length;
+  $('bench').querySelector('.section-head').hidden = !bench.length && !!feat.length;
+  $('empty').hidden = !!(feat.length || bench.length);
+  observe();
+}
+
+const io = 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches
+  ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' })
+  : null;
+function observe() {
+  document.querySelectorAll('.reveal:not(.in)').forEach((el) => (io ? io.observe(el) : el.classList.add('in')));
+}
+
+$('lang').addEventListener('click', () => { lang = lang === 'en' ? 'es' : 'en'; localStorage.setItem('wb-lang', lang); render(); });
+$('filters').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-f]'); if (!b) return;
+  filter = b.dataset.f; render();
+  document.querySelectorAll('#cards .reveal, #mini .reveal').forEach((el) => el.classList.add('in'));
+});
+
+$('statProjects').textContent = FEATURED.length + BENCH.length;
+$('year').textContent = new Date().getFullYear();
+render();
