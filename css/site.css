@@ -244,7 +244,7 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:700;margin-top:10px}
 .slide::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(120deg,color-mix(in srgb,var(--accent) 65%,transparent),transparent 45%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 .slide-img{display:grid;place-items:center;position:relative;overflow:hidden;background:#0e1119;padding:22px}
 .slide-img::before{content:"";position:absolute;inset:-40px;background:var(--bg) center/cover;filter:blur(36px) saturate(1.2);opacity:.55;transform:scale(1.1)}
-.slide-img img{position:relative;width:100%;aspect-ratio:1.905/1;object-fit:cover;border-radius:14px;box-shadow:0 24px 50px -20px rgba(0,0,0,.7);transition:transform 1s var(--ease)}
+.slide-img img{position:relative;width:100%;aspect-ratio:1.905/1;object-fit:cover;object-position:top;border-radius:14px;box-shadow:0 24px 50px -20px rgba(0,0,0,.7);transition:transform 1s var(--ease)}
 .slide:hover .slide-img img{transform:scale(1.03)}
 .slide-body{display:flex;flex-direction:column;padding:34px 36px 32px}
 .slide-body h3{font-size:clamp(30px,3vw,40px);font-weight:700;margin-top:14px}
