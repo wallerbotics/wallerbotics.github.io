@@ -267,3 +267,16 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:700;margin-top:10px}
   .slide-img img{border-radius:0;box-shadow:none}
 }
 @media (max-width:640px){.slide-body{padding:20px}.slide-body h3{font-size:26px}.car-ctrl{gap:10px}}
+
+/* flechas del carrusel a los costados */
+.car-stage{position:relative}
+.car-stage .car-btn{position:absolute;top:50%;z-index:3;width:52px;height:52px;margin-top:-26px;background:rgba(11,13,20,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 30px -10px rgba(0,0,0,.7)}
+.car-stage .car-btn:hover{background:rgba(30,34,48,.92)}
+.car-stage .car-btn svg{width:22px;height:22px}
+.car-stage .prev{left:-26px}
+.car-stage .next{right:-26px}
+.car-stage .car-btn:active{transform:scale(.94)}
+@media (min-width:1320px){.car-stage .prev{left:-76px}.car-stage .next{right:-76px}}
+@media (max-width:640px){.car-stage .car-btn{width:42px;height:42px;margin-top:0;top:calc((100vw - 32px) / 1.905 / 2 - 21px)}.car-stage .prev{left:8px}.car-stage .next{right:8px}}
+@media (max-width:1180px) and (min-width:961px){.car-stage .prev{left:14px}.car-stage .next{right:14px}}
+@media (max-width:960px) and (min-width:641px){.car-stage .car-btn{margin-top:0;top:calc((100vw - 48px) / 1.905 / 2 - 26px)}.car-stage .prev{left:14px}.car-stage .next{right:14px}}

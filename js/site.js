@@ -3,9 +3,9 @@ import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=15';
 const STRINGS = {
   en: {
     navWork: 'Projects', navLabs: 'Simulators', navBench: 'Hardware', navExp: 'Experience',
-    eyebrow: 'Hardware · mobile · automation · web',
+    eyebrow: 'Hardware · mobile · automation · artificial intelligence · web',
     heroTitle: 'I build things that <em>sense</em>, <em>move</em> and end up in your hands.',
-    heroLead: 'Hardware, mobile apps, automation and the web: from a doorbell you feel on your wrist to a reading app on your phone and PLC programs that drive elevators and cranes. These are the projects I\'ve built so far, most of them ready to try.',
+    heroLead: 'Hardware, mobile apps, automation, AI and the web: from a doorbell you feel on your wrist to a reading app on your phone and PLC programs that drive elevators and cranes. These are the projects I\'ve built so far, most of them ready to try.',
     ctaWork: 'See the projects', ctaLabs: 'Try a simulator',
     statProjects: 'projects', statYears: 'years building',
     liveChip: 'Ready to try',
@@ -23,9 +23,9 @@ const STRINGS = {
   },
   es: {
     navWork: 'Proyectos', navLabs: 'Simuladores', navBench: 'Hardware', navExp: 'Experiencia',
-    eyebrow: 'Hardware · móvil · automatización · web',
+    eyebrow: 'Hardware · móvil · automatización · inteligencia artificial · web',
     heroTitle: 'Construyo cosas que <em>sienten</em>, se <em>mueven</em> y llegan a tus manos.',
-    heroLead: 'Hardware, apps móviles, automatización y web: desde un timbre que sentís en la muñeca hasta una app de lectura en tu celular y programas de PLC que manejan ascensores y grúas. Estos son los proyectos que hice hasta ahora, la mayoría listos para probar.',
+    heroLead: 'Hardware, apps móviles, automatización, IA y web: desde un timbre que sentís en la muñeca hasta una app de lectura en tu celular y programas de PLC que manejan ascensores y grúas. Estos son los proyectos que hice hasta ahora, la mayoría listos para probar.',
     ctaWork: 'Ver los proyectos', ctaLabs: 'Probar un simulador',
     statProjects: 'proyectos', statYears: 'años construyendo',
     liveChip: 'Listos para probar',
@@ -123,12 +123,12 @@ function carousel(items) {
       <div class="slide-body">${cardBody(p)}</div>
     </article>`).join('');
   const dots = items.map((p, i) => `<button type="button" class="dot" data-go="${i}" aria-label="${esc(t('goTo')(i + 1))}: ${esc(L(p.title))}" style="--accent:${p.accent}"><i></i></button>`).join('');
-  return `<div class="viewport"><div class="track" id="track">${slides}</div></div>
-    <div class="car-ctrl">
-      <button type="button" class="car-btn" data-step="-1" aria-label="${t('prev')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-      <div class="dots">${dots}</div>
-      <button type="button" class="car-btn" data-step="1" aria-label="${t('next')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-    </div>`;
+  return `<div class="car-stage">
+      <div class="viewport"><div class="track" id="track">${slides}</div></div>
+      <button type="button" class="car-btn prev" data-step="-1" aria-label="${t('prev')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button type="button" class="car-btn next" data-step="1" aria-label="${t('next')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+    <div class="car-ctrl"><div class="dots">${dots}</div></div>`;
 }
 
 function mini(p, i) {
