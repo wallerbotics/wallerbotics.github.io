@@ -11,13 +11,14 @@ export const FILTERS = [
   { id: 'iot', label: ['IoT & AI', 'IoT e IA'] },
   { id: 'hardware', label: ['Hardware & firmware', 'Hardware y firmware'] },
   { id: 'bio', label: ['Bioinformatics', 'Bioinformática'] },
+  { id: 'health', label: ['Health & biotech', 'Salud y biotecnología'] },
   { id: 'automation', label: ['Automation', 'Automatización'] },
   { id: 'robotics', label: ['Robotics', 'Robótica'] },
 ];
 
 export const FEATURED = [
   {
-    id: 'sensebell', year: '2025', cats: ['iot', 'hardware', 'mobile'], img: 'img/sensebell.jpg?v=2', accent: '#2dd4bf',
+    id: 'sensebell', year: '2025', cats: ['iot', 'hardware', 'mobile'], carousel: true, img: 'img/sensebell.jpg?v=2', accent: '#2dd4bf',
     title: 'SenseBell',
     kicker: ['Smart doorbell + haptic wristband', 'Timbre inteligente + pulsera háptica'],
     desc: [
@@ -36,7 +37,7 @@ export const FEATURED = [
     ],
   },
   {
-    id: 'crucible', year: '2026', cats: ['bio', 'web'], img: 'img/crucible.jpg?v=2', accent: '#ff5a2a',
+    id: 'crucible', year: '2026', cats: ['bio', 'web'], carousel: true, img: 'img/crucible.jpg?v=2', accent: '#ff5a2a',
     title: 'Crucible',
     kicker: ['What a face can and can\'t tell', 'Lo que una cara puede y no puede decir'],
     desc: [
@@ -45,6 +46,17 @@ export const FEATURED = [
     ],
     tags: ['Python', 'PyTorch', 'Computer vision', ['Raw DNA', 'ADN crudo'], 'Admixture', 'ONNX'],
     site: PAGES + 'crucible-site/', code: null,
+  },
+  {
+    id: 'transmaxx', year: '2026', cats: ['mobile', 'health', 'bio'], img: 'img/transmaxx.jpg?v=1', accent: '#5ee0c8', carousel: true, soon: true,
+    title: 'Transmaxx',
+    kicker: ['Trans health, tracked privately', 'Salud trans, registrada en privado'],
+    desc: [
+      'A community app for transgender health and transition tracking, built with Kotlin Multiplatform for Android and iOS. Follow hormone therapy, make sense of lab results, train your voice and track progress with on-device computer vision, plus a safety mode with a quick exit and a duress PIN. It\'s local-first: health data stays encrypted on the phone.',
+      'Una app comunitaria de salud trans y seguimiento de la transición, hecha con Kotlin Multiplatform para Android e iOS. Seguí la terapia hormonal, entendé tus análisis, entrená la voz y registrá tu progreso con visión por computadora en el dispositivo, más un modo seguro con salida rápida y PIN de coacción. Funciona sin conexión: los datos de salud quedan cifrados en el teléfono.',
+    ],
+    tags: ['Kotlin Multiplatform', 'Android', 'iOS', 'TensorFlow Lite', ['On-device AI', 'IA en el dispositivo']],
+    site: 'https://transmaxx-ec1a8.web.app/', code: null,
   },
   {
     id: 'labs', year: '2026', cats: ['automation'], accent: '#ffb200', wide: true,
@@ -103,7 +115,7 @@ export const FEATURED = [
     site: PAGES + 'biohackers-waller/', code: GH + 'biohackers-waller',
   },
   {
-    id: 'algoritmos', year: '2021', cats: ['web'], img: 'img/algoritmos.jpg?v=2', accent: '#f7df1e',
+    id: 'algoritmos', year: '2021', cats: ['web'], img: 'img/algoritmos.jpg?v=3', accent: '#f7df1e',
     title: ['Math algorithms with JS', 'Algoritmos matemáticos con JS'],
     kicker: ['Zeller, Bayes and dates', 'Zeller, Bayes y fechas'],
     desc: [
@@ -111,10 +123,10 @@ export const FEATURED = [
       'La congruencia de Zeller para el día de la semana, el teorema de Bayes con un ejemplo y la distancia entre dos fechas, cada uno explicado y calculado en vivo mientras escribís.',
     ],
     tags: ['JavaScript', 'HTML', 'CSS'],
-    site: PAGES + 'algoritmosmatematicosconjs/', code: GH + 'algoritmosmatematicosconjs',
+    site: PAGES + 'algoritmosmatematicosconjs/', siteEs: PAGES + 'algoritmosmatematicosconjs/es/', code: GH + 'algoritmosmatematicosconjs',
   },
   {
-    id: 'aritmetica', year: '2021', cats: ['web'], img: 'img/aritmetica.jpg?v=2', accent: '#f7df1e',
+    id: 'aritmetica', year: '2021', cats: ['web'], img: 'img/aritmetica.jpg?v=3', accent: '#f7df1e',
     title: ['Arithmetic with JS', 'Aritmética con JavaScript'],
     kicker: ['Sums, products and Fibonacci', 'Sumatorio, productorio y Fibonacci'],
     desc: [
@@ -122,7 +134,7 @@ export const FEATURED = [
       'La notación sigma, el productorio y la sucesión de Fibonacci traducidos a código, solo con bucles. Cada sección explica la notación y tiene una calculadora que responde mientras escribís.',
     ],
     tags: ['JavaScript', 'HTML', 'CSS'],
-    site: PAGES + 'aritmeticaconjavascript/', code: GH + 'aritmeticaconjavascript',
+    site: PAGES + 'aritmeticaconjavascript/', siteEs: PAGES + 'aritmeticaconjavascript/es/', code: GH + 'aritmeticaconjavascript',
   },
 ];
 
