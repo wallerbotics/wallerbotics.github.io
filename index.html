@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>wallerbotics · Projects</title>
-<meta name="description" content="Projects across hardware, automation and the web: a smart doorbell you feel on your wrist, PLC and PIC simulators that run in the browser, apps and sites.">
+<meta name="description" content="Projects across hardware, mobile apps, automation and the web: a smart doorbell you feel on your wrist, a reading app, PLC and PIC simulators, and more.">
 <meta name="theme-color" content="#0b0d14">
 <meta property="og:type" content="website">
 <meta property="og:title" content="wallerbotics · Projects">
-<meta property="og:description" content="A smart doorbell you feel on your wrist, PLC and PIC simulators in the browser, apps and sites. Hardware, automation and the web.">
+<meta property="og:description" content="A smart doorbell you feel on your wrist, a reading app, PLC and PIC simulators and more. Hardware, mobile apps, automation and the web.">
 <meta property="og:url" content="https://wallerbotics.github.io/">
-<meta property="og:image" content="https://wallerbotics.github.io/og-image.png">
+<meta property="og:image" content="https://wallerbotics.github.io/og-image.png?v=3">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=4">
+<link rel="stylesheet" href="css/site.css?v=5">
 </head>
 <body>
 <div class="bg" aria-hidden="true"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><i class="grid"></i></div>
@@ -30,6 +30,7 @@
     <a href="#work" data-i18n="navWork"></a>
     <a href="#labs" data-i18n="navLabs"></a>
     <a href="#bench" data-i18n="navBench"></a>
+    <a href="#experience" data-i18n="navExp"></a>
     <a class="gh" href="https://github.com/wallerbotics" target="_blank" rel="noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg></a>
     <button class="lang" id="lang" type="button"><span data-l="en">EN</span><span data-l="es">ES</span></button>
   </nav>
@@ -47,14 +48,14 @@
       </div>
       <ul class="stats reveal">
         <li><b id="statProjects">0</b><span data-i18n="statProjects"></span></li>
-        <li><b>2</b><span data-i18n="statSims"></span></li>
+        <li><b>1+</b><span data-i18n="statSims"></span></li>
         <li><b>5+</b><span data-i18n="statYears"></span></li>
       </ul>
     </div>
     <div class="hero-art reveal" aria-hidden="true">
       <figure class="shot s1"><img src="img/sensebell.jpg" alt=""></figure>
-      <figure class="shot s2"><img src="img/plc.jpg" alt=""></figure>
-      <figure class="shot s3"><img src="img/pic16.jpg" alt=""></figure>
+      <figure class="shot s2"><img src="img/crucible.jpg" alt=""></figure>
+      <figure class="shot s3"><img src="img/plc.jpg" alt=""></figure>
       <span class="pulse"><i></i><b data-i18n="liveChip"></b></span>
     </div>
   </section>
@@ -75,6 +76,19 @@
     <div class="mini" id="mini"></div>
     <p class="empty" id="empty" hidden data-i18n="empty"></p>
   </section>
+  <section class="exp" id="experience">
+    <div class="section-head reveal">
+      <div><p class="eyebrow"><i></i><span data-i18n="expEyebrow"></span></p><h2 data-i18n="expTitle"></h2></div>
+    </div>
+    <article class="job reveal">
+      <div class="job-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="6" y="20" width="12" height="12" rx="2"/><rect x="22" y="20" width="12" height="12" rx="2"/><rect x="14" y="6" width="12" height="12" rx="2"/><path d="M4 36h32"/></svg></div>
+      <div class="job-body">
+        <div class="job-top"><div><h3>Nimble Robotics</h3><p class="job-role" data-i18n="expRole"></p></div><span class="job-when" data-i18n="expWhen"></span></div>
+        <p class="job-text" data-i18n="expText"></p>
+        <ul class="tags" id="expTags"></ul>
+      </div>
+    </article>
+  </section>
 </main>
 
 <footer class="foot">
@@ -84,6 +98,6 @@
   </div>
   <p class="foot-small">© <span id="year"></span> wallerbotics</p>
 </footer>
-<script type="module" src="js/site.js?v=7"></script>
+<script type="module" src="js/site.js?v=9"></script>
 </body>
 </html>

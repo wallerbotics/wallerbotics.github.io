@@ -208,3 +208,17 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:700;margin-top:10px}
 @media (max-width:640px){.wide-head{padding:22px 20px 0}.wide-head h3{font-size:25px}.subs{padding:16px 12px 12px;gap:14px}.sub-body{padding:18px}}
 
 .work{padding-top:24px}
+
+/* experience */
+.exp{margin-top:120px}
+.job{display:flex;gap:28px;padding:32px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line);position:relative;overflow:hidden}
+.job::after{content:"";position:absolute;right:-120px;top:-120px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(125,249,212,.14),transparent 65%);pointer-events:none}
+.job-mark{flex:none;width:64px;height:64px;display:grid;place-items:center;border-radius:18px;background:linear-gradient(135deg,rgba(125,249,212,.16),rgba(169,139,255,.16));color:var(--mint)}
+.job-mark svg{width:36px;height:36px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.job-body{flex:1;min-width:0}
+.job-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.job h3{font-size:28px;font-weight:700}
+.job-role{color:var(--mint);font-weight:500;margin-top:4px}
+.job-when{font:500 13px 'JetBrains Mono',monospace;color:var(--muted);padding:6px 12px;border-radius:99px;border:1px solid var(--line-2);white-space:nowrap}
+.job-text{color:var(--muted);margin-top:14px;max-width:760px}
+@media (max-width:640px){.exp{margin-top:90px}.job{flex-direction:column;gap:18px;padding:22px 20px}.job h3{font-size:24px}}
