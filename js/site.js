@@ -178,7 +178,6 @@ function setupCarousel() {
     x0 = null;
   }, { passive: true });
   go(0);
-  if (!reduced) carTimer = setInterval(() => { if (!carPaused && !document.hidden) go(carIdx + 1); }, 7000);
 }
 
 const match = (p) => filter === 'all' || p.cats.includes(filter);
