@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wallerbotics · Projects</title>
+<meta name="description" content="Projects across hardware, automation and the web: a smart doorbell you feel on your wrist, PLC and PIC simulators that run in the browser, apps and sites.">
+<meta name="theme-color" content="#0b0d14">
+<meta property="og:type" content="website">
+<meta property="og:title" content="wallerbotics · Projects">
+<meta property="og:description" content="A smart doorbell you feel on your wrist, PLC and PIC simulators in the browser, apps and sites. Hardware, automation and the web.">
+<meta property="og:url" content="https://wallerbotics.github.io/">
+<meta property="og:image" content="https://wallerbotics.github.io/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=1">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><i class="grid"></i></div>
+
+<header class="nav">
+  <a class="logo" href="./" aria-label="wallerbotics">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="url(#lg)"/><path d="M8 11l3.2 11 4.8-8 4.8 8L24 11" fill="none" stroke="#0b0d14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7df9d4"/><stop offset="1" stop-color="#a98bff"/></linearGradient></defs></svg>
+    <span>wallerbotics</span>
+  </a>
+  <nav class="links">
+    <a href="#work" data-i18n="navWork"></a>
+    <a href="#labs" data-i18n="navLabs"></a>
+    <a href="#bench" data-i18n="navBench"></a>
+    <a class="gh" href="https://github.com/wallerbotics" target="_blank" rel="noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg></a>
+    <button class="lang" id="lang" type="button"><span data-l="en">EN</span><span data-l="es">ES</span></button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow reveal"><i></i><span data-i18n="eyebrow"></span></p>
+      <h1 class="reveal" data-i18n-html="heroTitle"></h1>
+      <p class="lead reveal" data-i18n="heroLead"></p>
+      <div class="hero-cta reveal">
+        <a class="btn primary" href="#work"><span data-i18n="ctaWork"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+        <a class="btn" href="#labs" data-i18n="ctaLabs"></a>
+      </div>
+      <ul class="stats reveal">
+        <li><b id="statProjects">0</b><span data-i18n="statProjects"></span></li>
+        <li><b>2</b><span data-i18n="statSims"></span></li>
+        <li><b>5+</b><span data-i18n="statYears"></span></li>
+      </ul>
+    </div>
+    <div class="hero-art reveal" aria-hidden="true">
+      <figure class="shot s1"><img src="img/sensebell.jpg" alt=""></figure>
+      <figure class="shot s2"><img src="img/plc.jpg" alt=""></figure>
+      <figure class="shot s3"><img src="img/pic16.jpg" alt=""></figure>
+      <span class="pulse"><i></i><b data-i18n="liveChip"></b></span>
+    </div>
+  </section>
+
+  <section class="labs" id="labs">
+    <div class="labs-inner reveal">
+      <div>
+        <p class="eyebrow"><i></i><span data-i18n="labsEyebrow"></span></p>
+        <h2 data-i18n="labsTitle"></h2>
+        <p data-i18n="labsText"></p>
+      </div>
+      <div class="lab-links">
+        <a class="lab plc" href="https://wallerbotics.github.io/plc-lab/">
+          <span class="lab-ico"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 6v28M34 6v28M6 14h6M18 14h4M28 14h6M12 9v10M18 9v10M22 9v10M28 9v10M6 27h10M24 27h10" /><circle cx="20" cy="27" r="4"/></svg></span>
+          <span><b>PLC Lab</b><small data-i18n="labPlc"></small></span><em>→</em>
+        </a>
+        <a class="lab pic" href="https://wallerbotics.github.io/pic16-lab/">
+          <span class="lab-ico"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="12" y="5" width="16" height="30" rx="2"/><path d="M6 11h6M6 17h6M6 23h6M6 29h6M28 11h6M28 17h6M28 23h6M28 29h6"/></svg></span>
+          <span><b>PIC16 Lab</b><small data-i18n="labPic"></small></span><em>→</em>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="section-head reveal">
+      <div><p class="eyebrow"><i></i><span data-i18n="workEyebrow"></span></p><h2 data-i18n="workTitle"></h2></div>
+      <div class="filters" id="filters" role="group"></div>
+    </div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="bench" id="bench">
+    <div class="section-head reveal">
+      <div><p class="eyebrow"><i></i><span data-i18n="benchEyebrow"></span></p><h2 data-i18n="benchTitle"></h2></div>
+      <p class="section-note" data-i18n="benchText"></p>
+    </div>
+    <div class="mini" id="mini"></div>
+    <p class="empty" id="empty" hidden data-i18n="empty"></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <p class="foot-big" data-i18n="footBig"></p>
+    <a class="btn primary" href="https://github.com/wallerbotics" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg><span>github.com/wallerbotics</span></a>
+  </div>
+  <p class="foot-small">© <span id="year"></span> wallerbotics</p>
+</footer>
+<script type="module" src="js/site.js?v=1"></script>
+</body>
+</html>
