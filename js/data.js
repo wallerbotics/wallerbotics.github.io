@@ -4,8 +4,10 @@ const PAGES = 'https://wallerbotics.github.io/';
 
 export const FILTERS = [
   { id: 'all', label: ['All', 'Todos'] },
-  { id: 'web', label: ['Web & apps', 'Web y apps'] },
+  { id: 'web', label: ['Web', 'Web'] },
+  { id: 'mobile', label: ['Mobile apps', 'Apps móviles'] },
   { id: 'iot', label: ['IoT & AI', 'IoT e IA'] },
+  { id: 'hardware', label: ['Hardware & firmware', 'Hardware y firmware'] },
   { id: 'bio', label: ['Bioinformatics', 'Bioinformática'] },
   { id: 'automation', label: ['Automation', 'Automatización'] },
   { id: 'robotics', label: ['Robotics', 'Robótica'] },
@@ -13,7 +15,7 @@ export const FILTERS = [
 
 export const FEATURED = [
   {
-    id: 'sensebell', year: '2025', cats: ['iot'], img: 'img/sensebell.jpg', accent: '#2dd4bf',
+    id: 'sensebell', year: '2025', cats: ['iot', 'hardware', 'mobile'], img: 'img/sensebell.jpg', accent: '#2dd4bf',
     title: 'SenseBell',
     kicker: ['Smart doorbell + haptic wristband', 'Timbre inteligente + pulsera háptica'],
     desc: [
@@ -43,7 +45,7 @@ export const FEATURED = [
     site: PAGES + 'crucible-site/', code: null,
   },
   {
-    id: 'labs', year: '2026', cats: ['automation'], accent: '#ffb200', isNew: true, wide: true,
+    id: 'labs', year: '2026', cats: ['automation'], accent: '#ffb200', wide: true,
     title: ['Automation simulators', 'Simuladores de automatización'],
     kicker: ['PLC ladder and PIC Assembly, running live', 'Ladder de PLC y Assembly de PIC, en vivo'],
     subs: [
@@ -52,8 +54,8 @@ export const FEATURED = [
         title: 'PLC Lab',
         kicker: ['IDEC and Siemens simulator', 'Simulador IDEC y Siemens'],
         desc: [
-          'My IDEC WindLDR and Siemens STEP 7 programs running live in the browser, each one wired to an animated machine: elevators, a crane with an electromagnet and a bottling line. Simulating them turned up real bugs, with an optional fix you can try.',
-          'Mis programas de IDEC WindLDR y Siemens STEP 7 corriendo en vivo en el navegador, cada uno conectado a una máquina animada: ascensores, una grúa con electroimán y una línea de envasado. Al simularlos aparecieron errores reales, con una corrección opcional para probar.',
+          'My IDEC WindLDR and Siemens STEP 7 programs running live in the browser, each one wired to an animated machine. Call the elevator to any floor, carry a load across with the crane\'s electromagnet or watch the bottling line fill and count bottles, while the ladder diagram lights up.',
+          'Mis programas de IDEC WindLDR y Siemens STEP 7 corriendo en vivo en el navegador, cada uno conectado a una máquina animada. Llamá al ascensor a cualquier piso, mové una carga con el electroimán de la grúa o mirá cómo la línea de envasado llena y cuenta botellas, mientras se ilumina el diagrama ladder.',
         ],
         tags: ['Ladder', 'IDEC', 'Siemens S7', 'JavaScript', 'SVG'],
         site: PAGES + 'plc-lab/', code: GH + 'plc-lab',
@@ -77,7 +79,7 @@ export const FEATURED = [
     ],
   },
   {
-    id: 'minerva', year: '2021', cats: ['web'], img: 'img/minerva.jpg', accent: '#8b5cf6',
+    id: 'minerva', year: '2021', cats: ['mobile', 'web'], img: 'img/minerva.jpg', accent: '#8b5cf6',
     title: 'Minerva',
     kicker: ['PDF library and reading club', 'Biblioteca de PDF y club de lectura'],
     desc: [
@@ -135,7 +137,7 @@ export const BENCH = [
     code: GH + 'roboDK',
   },
   {
-    id: 'motors', year: '2023', cats: ['robotics'], icon: 'stepper', accent: '#f472b6',
+    id: 'motors', year: '2023', cats: ['robotics', 'hardware'], icon: 'stepper', accent: '#f472b6',
     title: ['Stepper motor control', 'Control de motores paso a paso'],
     desc: [
       'Arduino sketches for bipolar steppers: a full-turn test, linear motion measured in centimeters and an axis driven from an Arduino Mega with end-stop pins.',
@@ -145,7 +147,7 @@ export const BENCH = [
     code: GH + 'arduino-motors',
   },
   {
-    id: 'robotica1', year: '2023', cats: ['robotics'], icon: 'sonar', accent: '#fbbf24',
+    id: 'robotica1', year: '2023', cats: ['robotics', 'hardware'], icon: 'sonar', accent: '#fbbf24',
     title: ['Robotics prototype', 'Prototipo de robótica'],
     desc: [
       'An ultrasonic sensor watches the path and stops a PWM-driven DC motor, lighting a warning LED, when something comes within 10 cm.',
@@ -155,7 +157,7 @@ export const BENCH = [
     code: GH + 'proyecto-robotica-1',
   },
   {
-    id: 'neopixel', year: '2023', cats: ['robotics', 'iot'], icon: 'rgb', accent: '#a78bfa',
+    id: 'neopixel', year: '2023', cats: ['hardware', 'iot'], icon: 'rgb', accent: '#a78bfa',
     title: ['RGB LED controller', 'Controlador de LED RGB'],
     desc: [
       'NeoPixel colors driven by a joystick, by proximity through an ultrasonic sensor or by Bluetooth commands, with smooth 100-step color transitions.',
