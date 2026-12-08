@@ -1,4 +1,5 @@
-import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=16';
+import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=17';
+import { DE } from './de.js?v=1';
 
 const STRINGS = {
   en: {
@@ -41,6 +42,26 @@ const STRINGS = {
     expTags: ['Robótica', 'Depósitos', 'Logística en la nube', 'Soporte de ingeniería'],
     footBig: '¿Querés ver cómo funciona algo? Todo está en GitHub.',
   },
+  de: {
+    navWork: 'Projekte', navLabs: 'Simulatoren', navBench: 'Hardware', navExp: 'Erfahrung',
+    eyebrow: 'Hardware · Mobile · Automatisierung · Künstliche Intelligenz · Web',
+    heroTitle: 'Ich baue Dinge, die <em>fühlen</em>, sich <em>bewegen</em> und in deinen Händen landen.',
+    heroLead: 'Hardware, mobile Apps, Automatisierung, KI und das Web: von einer Türklingel, die man am Handgelenk spürt, über eine Lese-App auf dem Handy bis zu SPS-Programmen, die Aufzüge und Krane steuern. Das sind die Projekte, die ich bisher gebaut habe, die meisten davon zum Ausprobieren.',
+    ctaWork: 'Zu den Projekten', ctaLabs: 'Simulator ausprobieren',
+    statProjects: 'Projekte', statYears: 'Jahre Erfahrung',
+    liveChip: 'Zum Ausprobieren',
+    workEyebrow: 'Projekte', workTitle: 'Ausgewählte Arbeiten',
+    benchEyebrow: 'Auf der Werkbank', benchTitle: 'Hardware und Robotik',
+    benchText: 'Kleinere Projekte mit Motoren, Sensoren und LEDs. Der Code liegt auf GitHub.',
+    open: 'Website öffnen', code: 'Code', parts: 'Repos in diesem Projekt', isNew: 'Neu', soon: 'Demnächst',
+    carLabel: 'Ausgewählte Projekte', prev: 'Vorheriges Projekt', next: 'Nächstes Projekt', goTo: (n) => `Zu Projekt ${n}`, slideOf: (a, b) => `${a} von ${b}`,
+    empty: 'Für diesen Filter gibt es nichts.',
+    expEyebrow: 'Erfahrung', expTitle: 'Wo ich arbeite',
+    expRole: 'Software-Contractor · Support Engineer', expWhen: 'Aktuelle Position',
+    expText: 'Ich arbeite als Contractor für Nimble Robotics, das Unternehmen aus San Francisco, das autonome, von Robotern betriebene Lager für Cloud-Logistik baut. Als Software- und Support-Engineer sorge ich dafür, dass das robotergestützte Fulfillment läuft: Ich untersuche Probleme in der Lagersoftware, von den Bestellungen bis zu den Robotern in der Halle, und arbeite mit den Engineering-Teams an ihrer Lösung.',
+    expTags: ['Robotik', 'Lagerlogistik', 'Cloud-Logistik', 'Support Engineering'],
+    footBig: 'Neugierig, wie etwas funktioniert? Alles liegt auf GitHub.',
+  },
 };
 
 const $ = (id) => document.getElementById(id);
@@ -48,9 +69,16 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 
 const stored = localStorage.getItem('wb-lang');
 const params = new URLSearchParams(location.search).get('lang');
-let lang = params === 'es' || params === 'en' ? params : stored === 'es' ? 'es' : 'en';
+const LANGS = ['en', 'es', 'de'];
+let lang = LANGS.includes(params) ? params : LANGS.includes(stored) ? stored : 'en';
 let filter = 'all';
-const L = (v) => (Array.isArray(v) ? v[lang === 'es' ? 1 : 0] : v);
+// Arrays de datos son [en, es]; el alemán sale del diccionario DE (si falta, queda en inglés).
+const L = (v) => {
+  const en = Array.isArray(v) ? v[0] : v;
+  if (lang === 'es') return Array.isArray(v) ? v[1] : v;
+  if (lang === 'de') return DE[en] ?? en;
+  return en;
+};
 
 const ICONS = {
   arm: '<path d="M8 34h16M16 34v-6M16 28l-4-10 10-6 8 6M30 18l4 4"/><circle cx="12" cy="18" r="2.6"/><circle cx="22" cy="12" r="2.6"/><circle cx="30" cy="18" r="2.6"/>',
@@ -187,9 +215,8 @@ function render() {
   document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll('[data-i18n-html]').forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); });
   $('expTags').innerHTML = t('expTags').map((x) => `<li>${esc(x)}</li>`).join('');
-  document.querySelectorAll('#lang [data-l]').forEach((el) => el.classList.toggle('on', el.dataset.l === lang));
-  $('lang').setAttribute('aria-label', lang === 'es' ? 'Switch to English' : 'Cambiar a español');
-  $('filters').setAttribute('aria-label', lang === 'es' ? 'Filtrar proyectos' : 'Filter projects');
+  document.querySelectorAll('#lang [data-l]').forEach((el) => { el.classList.toggle('on', el.dataset.l === lang); el.setAttribute('aria-pressed', el.dataset.l === lang); });
+  $('filters').setAttribute('aria-label', { en: 'Filter projects', es: 'Filtrar proyectos', de: 'Projekte filtern' }[lang]);
   $('filters').innerHTML = FILTERS.map((f) => `<button type="button" data-f="${f.id}" aria-pressed="${f.id === filter}">${esc(L(f.label))}</button>`).join('');
   const feat = FEATURED.filter(match), bench = BENCH.filter(match);
   const car = filter === 'all' ? feat.filter((p) => p.carousel) : [];
@@ -213,7 +240,10 @@ function observe() {
   document.querySelectorAll('.reveal:not(.in)').forEach((el) => (io ? io.observe(el) : el.classList.add('in')));
 }
 
-$('lang').addEventListener('click', () => { lang = lang === 'en' ? 'es' : 'en'; localStorage.setItem('wb-lang', lang); render(); });
+$('lang').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-l]'); if (!b || b.dataset.l === lang) return;
+  lang = b.dataset.l; localStorage.setItem('wb-lang', lang); render();
+});
 $('filters').addEventListener('click', (e) => {
   const b = e.target.closest('button[data-f]'); if (!b) return;
   filter = b.dataset.f; render();

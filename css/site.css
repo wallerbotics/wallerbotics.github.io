@@ -31,9 +31,10 @@ ul{list-style:none;padding:0}
 .gh{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;color:var(--muted);transition:color .2s,background .2s}
 .gh:hover{color:var(--text);background:rgba(255,255,255,.05)}
 .gh svg{width:20px;height:20px;fill:currentColor}
-.lang{display:flex;padding:3px;border-radius:11px;background:rgba(255,255,255,.05);border:1px solid var(--line);cursor:pointer;font:600 12px Inter,sans-serif;margin-left:4px}
-.lang span{padding:5px 9px;border-radius:8px;color:var(--dim);transition:all .25s var(--ease)}
-.lang span.on{background:var(--text);color:var(--bg)}
+.lang{display:flex;padding:3px;border-radius:11px;background:rgba(255,255,255,.05);border:1px solid var(--line);margin-left:4px}
+.lang button{padding:5px 9px;border:0;border-radius:8px;background:none;color:var(--dim);font:600 12px Inter,sans-serif;cursor:pointer;transition:all .25s var(--ease)}
+.lang button:hover{color:var(--text)}
+.lang button.on{background:var(--text);color:var(--bg)}
 
 main,.foot{width:min(1180px,calc(100% - 48px));margin:0 auto}
 
