@@ -48,7 +48,7 @@ export const FEATURED = [
     site: PAGES + 'crucible-site/', code: null,
   },
   {
-    id: 'transmaxx', year: '2026', cats: ['mobile', 'health', 'bio'], img: 'img/transmaxx.jpg?v=1', accent: '#5ee0c8', carousel: true, soon: true,
+    id: 'transmaxx', year: '2026', cats: ['mobile', 'health', 'bio'], img: 'img/transmaxx.jpg?v=2', accent: '#5ee0c8', carousel: true, soon: true,
     title: 'Transmaxx',
     kicker: ['Trans health, tracked privately', 'Salud trans, registrada en privado'],
     desc: [
