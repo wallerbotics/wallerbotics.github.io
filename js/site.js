@@ -1,34 +1,42 @@
-import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=7';
+import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=9';
 
 const STRINGS = {
   en: {
-    navWork: 'Projects', navLabs: 'Simulators', navBench: 'Hardware',
-    eyebrow: 'Hardware · automation · web',
-    heroTitle: 'I build things that <em>sense</em>, <em>move</em> and run in your browser.',
-    heroLead: 'From a doorbell you feel on your wrist to PLC programs driving virtual elevators. These are the projects I\'ve built so far, most of them live and ready to try.',
+    navWork: 'Projects', navLabs: 'Simulators', navBench: 'Hardware', navExp: 'Experience',
+    eyebrow: 'Hardware · mobile · automation · web',
+    heroTitle: 'I build things that <em>sense</em>, <em>move</em> and end up in your hands.',
+    heroLead: 'Hardware, mobile apps, automation and the web: from a doorbell you feel on your wrist to a reading app on your phone and PLC programs that drive elevators and cranes. These are the projects I\'ve built so far, most of them ready to try.',
     ctaWork: 'See the projects', ctaLabs: 'Try a simulator',
-    statProjects: 'projects', statSims: 'live simulators', statYears: 'years building',
-    liveChip: 'Live in the browser',
+    statProjects: 'projects', statSims: 'year in industry', statYears: 'years building',
+    liveChip: 'Ready to try',
     workEyebrow: 'Projects', workTitle: 'Selected work',
     benchEyebrow: 'On the workbench', benchTitle: 'Hardware and robotics',
     benchText: 'Smaller builds with motors, sensors and LEDs. The code is on GitHub.',
     open: 'Open site', code: 'Code', parts: 'Repos in this project', isNew: 'New',
     empty: 'Nothing here for this filter.',
+    expEyebrow: 'Experience', expTitle: 'Where I work',
+    expRole: 'Software contractor · Support engineer', expWhen: '1+ year · current',
+    expText: 'I work as a contractor for Nimble Robotics, a company building autonomous, robot-run warehouses for cloud logistics. As a software and support engineer, I help keep robotic fulfillment running: I dig into issues across the warehouse software, from orders to the robots on the floor, and work with the engineering teams to get them fixed.',
+    expTags: ['Robotics', 'Warehousing', 'Cloud logistics', 'Support engineering'],
     footBig: 'Want to see how something works? Everything is on GitHub.',
   },
   es: {
-    navWork: 'Proyectos', navLabs: 'Simuladores', navBench: 'Hardware',
-    eyebrow: 'Hardware · automatización · web',
-    heroTitle: 'Construyo cosas que <em>sienten</em>, se <em>mueven</em> y corren en tu navegador.',
-    heroLead: 'Desde un timbre que sentís en la muñeca hasta programas de PLC que manejan ascensores virtuales. Estos son los proyectos que hice hasta ahora, la mayoría en línea y listos para probar.',
+    navWork: 'Proyectos', navLabs: 'Simuladores', navBench: 'Hardware', navExp: 'Experiencia',
+    eyebrow: 'Hardware · móvil · automatización · web',
+    heroTitle: 'Construyo cosas que <em>sienten</em>, se <em>mueven</em> y llegan a tus manos.',
+    heroLead: 'Hardware, apps móviles, automatización y web: desde un timbre que sentís en la muñeca hasta una app de lectura en tu celular y programas de PLC que manejan ascensores y grúas. Estos son los proyectos que hice hasta ahora, la mayoría listos para probar.',
     ctaWork: 'Ver los proyectos', ctaLabs: 'Probar un simulador',
-    statProjects: 'proyectos', statSims: 'simuladores en vivo', statYears: 'años construyendo',
-    liveChip: 'En vivo en el navegador',
+    statProjects: 'proyectos', statSims: 'año en la industria', statYears: 'años construyendo',
+    liveChip: 'Listos para probar',
     workEyebrow: 'Proyectos', workTitle: 'Trabajos destacados',
     benchEyebrow: 'En el banco de trabajo', benchTitle: 'Hardware y robótica',
     benchText: 'Proyectos más chicos con motores, sensores y LEDs. El código está en GitHub.',
     open: 'Abrir sitio', code: 'Código', parts: 'Repos de este proyecto', isNew: 'Nuevo',
     empty: 'No hay nada para este filtro.',
+    expEyebrow: 'Experiencia', expTitle: 'Dónde trabajo',
+    expRole: 'Contractor de software · Support engineer', expWhen: 'Más de un año · actual',
+    expText: 'Trabajo como contractor para Nimble Robotics, una empresa que construye depósitos autónomos operados por robots para logística en la nube. Como ingeniero de software y soporte, ayudo a que el fulfillment robótico siga funcionando: investigo problemas en el software del depósito, desde los pedidos hasta los robots en el piso, y trabajo con los equipos de ingeniería para resolverlos.',
+    expTags: ['Robótica', 'Depósitos', 'Logística en la nube', 'Soporte de ingeniería'],
     footBig: '¿Querés ver cómo funciona algo? Todo está en GitHub.',
   },
 };
@@ -116,6 +124,7 @@ function render() {
   document.documentElement.lang = lang;
   document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll('[data-i18n-html]').forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); });
+  $('expTags').innerHTML = t('expTags').map((x) => `<li>${esc(x)}</li>`).join('');
   document.querySelectorAll('#lang [data-l]').forEach((el) => el.classList.toggle('on', el.dataset.l === lang));
   $('lang').setAttribute('aria-label', lang === 'es' ? 'Switch to English' : 'Cambiar a español');
   $('filters').setAttribute('aria-label', lang === 'es' ? 'Filtrar proyectos' : 'Filter projects');

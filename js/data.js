@@ -6,6 +6,8 @@ export const FILTERS = [
   { id: 'all', label: ['All', 'Todos'] },
   { id: 'web', label: ['Web', 'Web'] },
   { id: 'mobile', label: ['Mobile apps', 'Apps móviles'] },
+  { id: 'social', label: ['Social media', 'Redes sociales'] },
+  { id: 'ecommerce', label: ['E-commerce', 'E-commerce'] },
   { id: 'iot', label: ['IoT & AI', 'IoT e IA'] },
   { id: 'hardware', label: ['Hardware & firmware', 'Hardware y firmware'] },
   { id: 'bio', label: ['Bioinformatics', 'Bioinformática'] },
@@ -15,7 +17,7 @@ export const FILTERS = [
 
 export const FEATURED = [
   {
-    id: 'sensebell', year: '2025', cats: ['iot', 'hardware', 'mobile'], img: 'img/sensebell.jpg', accent: '#2dd4bf',
+    id: 'sensebell', year: '2025', cats: ['iot', 'hardware', 'mobile'], img: 'img/sensebell.jpg?v=2', accent: '#2dd4bf',
     title: 'SenseBell',
     kicker: ['Smart doorbell + haptic wristband', 'Timbre inteligente + pulsera háptica'],
     desc: [
@@ -34,7 +36,7 @@ export const FEATURED = [
     ],
   },
   {
-    id: 'crucible', year: '2026', cats: ['bio', 'web'], img: 'img/crucible.jpg', accent: '#ff5a2a',
+    id: 'crucible', year: '2026', cats: ['bio', 'web'], img: 'img/crucible.jpg?v=2', accent: '#ff5a2a',
     title: 'Crucible',
     kicker: ['What a face can and can\'t tell', 'Lo que una cara puede y no puede decir'],
     desc: [
@@ -50,7 +52,7 @@ export const FEATURED = [
     kicker: ['PLC ladder and PIC Assembly, running live', 'Ladder de PLC y Assembly de PIC, en vivo'],
     subs: [
       {
-        id: 'plc', img: 'img/plc.jpg', accent: '#ffb200',
+        id: 'plc', img: 'img/plc.jpg?v=2', accent: '#ffb200',
         title: 'PLC Lab',
         kicker: ['IDEC and Siemens simulator', 'Simulador IDEC y Siemens'],
         desc: [
@@ -65,7 +67,7 @@ export const FEATURED = [
         ],
       },
       {
-        id: 'pic16', img: 'img/pic16.jpg', accent: '#2ee6a8',
+        id: 'pic16', img: 'img/pic16.jpg?v=2', accent: '#2ee6a8',
         title: 'PIC16 Lab',
         kicker: ['PIC16F84A assembler and simulator', 'Ensamblador y simulador del PIC16F84A'],
         desc: [
@@ -79,7 +81,7 @@ export const FEATURED = [
     ],
   },
   {
-    id: 'minerva', year: '2021', cats: ['mobile', 'web'], img: 'img/minerva.jpg', accent: '#8b5cf6',
+    id: 'minerva', year: '2021', cats: ['web', 'mobile', 'social'], img: 'img/minerva.jpg?v=2', accent: '#8b5cf6',
     title: 'Minerva',
     kicker: ['PDF library and reading club', 'Biblioteca de PDF y club de lectura'],
     desc: [
@@ -90,7 +92,7 @@ export const FEATURED = [
     site: PAGES + 'Minerva/', code: GH + 'Minerva',
   },
   {
-    id: 'biohackers', year: '2021', cats: ['web'], img: 'img/biohackers.jpg', accent: '#e040fb',
+    id: 'biohackers', year: '2021', cats: ['web', 'ecommerce'], img: 'img/biohackers.jpg?v=2', accent: '#e040fb',
     title: 'Biohackers',
     kicker: ['Transhumanist e-commerce', 'E-commerce transhumanista'],
     desc: [
@@ -101,7 +103,7 @@ export const FEATURED = [
     site: PAGES + 'biohackers-waller/', code: GH + 'biohackers-waller',
   },
   {
-    id: 'algoritmos', year: '2021', cats: ['web'], img: 'img/algoritmos.jpg', accent: '#f7df1e',
+    id: 'algoritmos', year: '2021', cats: ['web'], img: 'img/algoritmos.jpg?v=2', accent: '#f7df1e',
     title: ['Math algorithms with JS', 'Algoritmos matemáticos con JS'],
     kicker: ['Zeller, Bayes and dates', 'Zeller, Bayes y fechas'],
     desc: [
@@ -112,7 +114,7 @@ export const FEATURED = [
     site: PAGES + 'algoritmosmatematicosconjs/', code: GH + 'algoritmosmatematicosconjs',
   },
   {
-    id: 'aritmetica', year: '2021', cats: ['web'], img: 'img/aritmetica.jpg', accent: '#f7df1e',
+    id: 'aritmetica', year: '2021', cats: ['web'], img: 'img/aritmetica.jpg?v=2', accent: '#f7df1e',
     title: ['Arithmetic with JS', 'Aritmética con JavaScript'],
     kicker: ['Sums, products and Fibonacci', 'Sumatorio, productorio y Fibonacci'],
     desc: [
