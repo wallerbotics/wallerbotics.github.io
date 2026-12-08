@@ -36,10 +36,10 @@ export const FEATURED = [
     title: 'Crucible',
     kicker: ['What a face can and can\'t tell', 'Lo que una cara puede y no puede decir'],
     desc: [
-      'Selfie ancestry apps sell country-level percentages from a face. Crucible puts that machine on trial: models running in your browser read your age, which a face does show, and your ancestry, which it mostly doesn\'t. Nothing is stored.',
-      'Las apps de ascendencia por selfie venden porcentajes por país a partir de una cara. Crucible pone esa máquina a prueba: modelos que corren en tu navegador leen tu edad, que la cara sí muestra, y tu ascendencia, que casi no muestra. No se guarda nada.',
+      'Selfie ancestry apps sell country-level percentages from a face. Crucible puts that machine on trial: models in your browser read your age, which a face does show, and your ancestry, which it mostly doesn\'t. Load your raw DNA file from 23andMe, AncestryDNA, MyHeritage or FamilyTreeDNA and it compares the face against your genes: admixture across broad regions plus paternal and maternal haplogroups. Nothing is uploaded or stored.',
+      'Las apps de ascendencia por selfie venden porcentajes por país a partir de una cara. Crucible pone esa máquina a prueba: modelos en tu navegador leen tu edad, que la cara sí muestra, y tu ascendencia, que casi no muestra. Cargá tu archivo de ADN crudo de 23andMe, AncestryDNA, MyHeritage o FamilyTreeDNA y compara la cara con tus genes: admixture por grandes regiones y haplogrupos paterno y materno. No se sube ni se guarda nada.',
     ],
-    tags: ['Computer vision', 'ONNX', 'MediaPipe', 'JavaScript'],
+    tags: ['Python', 'PyTorch', 'Computer vision', ['Raw DNA', 'ADN crudo'], 'Admixture', 'ONNX'],
     site: PAGES + 'crucible-site/', code: null,
   },
   {
