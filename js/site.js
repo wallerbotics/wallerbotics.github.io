@@ -1,4 +1,4 @@
-import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=5';
+import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=6';
 
 const STRINGS = {
   en: {
@@ -9,7 +9,7 @@ const STRINGS = {
     ctaWork: 'See the projects', ctaLabs: 'Try a simulator',
     statProjects: 'projects', statSims: 'live simulators', statYears: 'years building',
     liveChip: 'Live in the browser',
-    labsEyebrow: 'New', labsTitle: 'My automation coursework, running live',
+    labsEyebrow: 'Simulators', labsTitle: 'My automation coursework, running live',
     labsText: 'Ladder programs and PIC Assembly usually stay as files nobody can open. These two simulators run the originals in the browser, so you can press the buttons and watch them work.',
     labPlc: 'IDEC and Siemens ladder with animated machines', labPic: 'PIC16F84A assembler and simulator',
     workEyebrow: 'Projects', workTitle: 'Selected work',
@@ -27,7 +27,7 @@ const STRINGS = {
     ctaWork: 'Ver los proyectos', ctaLabs: 'Probar un simulador',
     statProjects: 'proyectos', statSims: 'simuladores en vivo', statYears: 'años construyendo',
     liveChip: 'En vivo en el navegador',
-    labsEyebrow: 'Nuevo', labsTitle: 'Mis trabajos de automatización, funcionando',
+    labsEyebrow: 'Simuladores', labsTitle: 'Mis trabajos de automatización, funcionando',
     labsText: 'Los programas ladder y el Assembly de PIC suelen quedar como archivos que nadie puede abrir. Estos dos simuladores corren los originales en el navegador: apretás los botones y los ves funcionar.',
     labPlc: 'Ladder de IDEC y Siemens con máquinas animadas', labPic: 'Ensamblador y simulador del PIC16F84A',
     workEyebrow: 'Proyectos', workTitle: 'Trabajos destacados',
