@@ -157,7 +157,7 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:700;margin-top:10px}
   .links>a:not(.gh){display:none}
   main,.foot{width:calc(100% - 32px)}
   .hero{padding:44px 0 40px}
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
   .stats span{font-size:12.5px;line-height:1.35}
   .stats b{font-size:24px}
   .lab{padding:14px 16px;gap:14px}
@@ -223,21 +223,11 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:700;margin-top:10px}
 .job-text{color:var(--muted);margin-top:14px;max-width:760px}
 @media (max-width:640px){.exp{margin-top:90px}.job{flex-direction:column;gap:18px;padding:22px 20px}.job h3{font-size:24px}}
 
-/* currently at (hero) */
-.stats li.now{gap:6px;padding-left:40px;border-left:1px solid var(--line)}
-.stats li.now>span:first-child{font:500 12px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
-.stats li.now a{display:block;width:max-content;transition:opacity .2s}
-.stats li.now a:hover{opacity:.8}
-.stats li.now img{height:26px;width:auto}
-.stats .where{display:inline-flex;align-items:center;gap:5px;color:var(--mint);font-size:13.5px;font-weight:500}
-.where svg,.job-place svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
 /* experience logo + place */
-.job-logo{flex:none;width:150px;height:76px;display:grid;place-items:center;border-radius:18px;background:linear-gradient(135deg,rgba(125,249,212,.12),rgba(169,139,255,.14));border:1px solid var(--line-2)}
-.job-logo img{width:104px;height:auto}
+.job-logo{flex:none;width:76px;height:76px;border-radius:20px;overflow:hidden;box-shadow:0 14px 30px -14px rgba(88,200,169,.6)}
+.job-logo img{width:100%;height:100%}
 .job-place{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:6px 12px 6px 10px;border-radius:99px;background:rgba(125,249,212,.1);color:var(--mint);font-weight:600;font-size:14px}
 .job-place svg{width:16px;height:16px}
 @media (max-width:640px){
-  .stats{grid-template-columns:1fr 1fr}
-  .stats li.now{grid-column:1/-1;padding-left:0;border-left:0;padding-top:16px;border-top:1px solid var(--line)}
-  .job-logo{width:130px;height:64px}
+  .job-logo{width:64px;height:64px;border-radius:17px}
 }
