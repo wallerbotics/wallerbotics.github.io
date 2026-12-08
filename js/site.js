@@ -1,4 +1,4 @@
-import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=14';
+import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=15';
 
 const STRINGS = {
   en: {
