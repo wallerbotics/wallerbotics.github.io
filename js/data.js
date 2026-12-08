@@ -6,6 +6,7 @@ export const FILTERS = [
   { id: 'all', label: ['All', 'Todos'] },
   { id: 'web', label: ['Web & apps', 'Web y apps'] },
   { id: 'iot', label: ['IoT & AI', 'IoT e IA'] },
+  { id: 'bio', label: ['Bioinformatics', 'Bioinformática'] },
   { id: 'automation', label: ['Automation', 'Automatización'] },
   { id: 'robotics', label: ['Robotics', 'Robótica'] },
 ];
@@ -31,7 +32,7 @@ export const FEATURED = [
     ],
   },
   {
-    id: 'crucible', year: '2026', cats: ['web', 'iot'], img: 'img/crucible.jpg', accent: '#ff5a2a',
+    id: 'crucible', year: '2026', cats: ['bio', 'web'], img: 'img/crucible.jpg', accent: '#ff5a2a',
     title: 'Crucible',
     kicker: ['What a face can and can\'t tell', 'Lo que una cara puede y no puede decir'],
     desc: [
