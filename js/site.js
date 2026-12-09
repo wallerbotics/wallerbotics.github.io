@@ -250,6 +250,5 @@ $('filters').addEventListener('click', (e) => {
   document.querySelectorAll('#cards .reveal, #mini .reveal').forEach((el) => el.classList.add('in'));
 });
 
-$('statProjects').textContent = FEATURED.reduce((n, p) => n + (p.subs ? p.subs.length : 1), 0) + BENCH.length;
 $('year').textContent = new Date().getFullYear();
 render();
