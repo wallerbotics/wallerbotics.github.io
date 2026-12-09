@@ -54,10 +54,10 @@ export const FEATURED = [
     title: 'Transmaxx',
     kicker: ['Transgender health and lookmaxxing, tracked privately', 'Salud trans y lookmaxxing, registrados en privado'],
     desc: [
-      'A community app for transgender health and transition tracking, built with Kotlin Multiplatform for Android and iOS. Follow hormone therapy, make sense of lab results, train your voice and track progress with on-device computer vision, plus a safety mode with a quick exit and a duress PIN. It\'s local-first: health data stays encrypted on the phone.',
-      'Una app comunitaria de salud trans y seguimiento de la transición, hecha con Kotlin Multiplatform para Android e iOS. Seguí la terapia hormonal, entendé tus análisis, entrená la voz y registrá tu progreso con visión por computadora en el dispositivo, más un modo seguro con salida rápida y PIN de coacción. Funciona sin conexión: los datos de salud quedan cifrados en el teléfono.',
+      'A community app for transgender health and transition tracking, built with Kotlin Multiplatform for Android and iOS. Follow hormone therapy, make sense of lab results, train your voice and track body changes with on-device body scans: pose estimation, plus prototype LiDAR and TrueDepth 3D measurements on iPhone. There\'s also a safety mode with a quick exit and a duress PIN. It\'s local-first: health data stays encrypted on the phone.',
+      'Una app comunitaria de salud trans y seguimiento de la transición, hecha con Kotlin Multiplatform para Android e iOS. Seguí la terapia hormonal, entendé tus análisis, entrená la voz y registrá los cambios del cuerpo con escaneos corporales en el dispositivo: estimación de pose y, en iPhone, mediciones 3D con LiDAR y TrueDepth en fase de prototipo. También tiene un modo seguro con salida rápida y PIN de coacción. Funciona sin conexión: los datos de salud quedan cifrados en el teléfono.',
     ],
-    tags: ['Kotlin Multiplatform', 'Android', 'iOS', 'TensorFlow Lite', ['On-device AI', 'IA en el dispositivo']],
+    tags: ['Kotlin Multiplatform', 'Android', 'iOS', ['Body scanning', 'Escaneo corporal'], 'LiDAR', 'TensorFlow Lite', ['On-device AI', 'IA en el dispositivo']],
     site: 'https://transmaxx-ec1a8.web.app/', code: null,
   },
   {

@@ -33,9 +33,10 @@ export const DE = {
 
   // Transmaxx
   'Transgender health and lookmaxxing, tracked privately': 'Trans-Gesundheit und Lookmaxxing, privat erfasst',
-  'A community app for transgender health and transition tracking, built with Kotlin Multiplatform for Android and iOS. Follow hormone therapy, make sense of lab results, train your voice and track progress with on-device computer vision, plus a safety mode with a quick exit and a duress PIN. It\'s local-first: health data stays encrypted on the phone.':
-    'Eine Community-App für Trans-Gesundheit und das Begleiten der Transition, gebaut mit Kotlin Multiplatform für Android und iOS. Hormontherapie verfolgen, Laborwerte verstehen, die Stimme trainieren und Fortschritte mit Computer Vision direkt auf dem Gerät festhalten, dazu ein Sicherheitsmodus mit Schnellausstieg und Notfall-PIN. Local-first: Gesundheitsdaten bleiben verschlüsselt auf dem Handy.',
+  'A community app for transgender health and transition tracking, built with Kotlin Multiplatform for Android and iOS. Follow hormone therapy, make sense of lab results, train your voice and track body changes with on-device body scans: pose estimation, plus prototype LiDAR and TrueDepth 3D measurements on iPhone. There\'s also a safety mode with a quick exit and a duress PIN. It\'s local-first: health data stays encrypted on the phone.':
+    'Eine Community-App für Trans-Gesundheit und das Begleiten der Transition, gebaut mit Kotlin Multiplatform für Android und iOS. Hormontherapie verfolgen, Laborwerte verstehen, die Stimme trainieren und Körperveränderungen mit Body-Scans direkt auf dem Gerät festhalten: Posenerkennung und auf dem iPhone 3D-Messungen mit LiDAR und TrueDepth, noch als Prototyp. Dazu kommt ein Sicherheitsmodus mit Schnellausstieg und Notfall-PIN. Local-first: Gesundheitsdaten bleiben verschlüsselt auf dem Handy.',
   'On-device AI': 'KI auf dem Gerät',
+  'Body scanning': 'Body-Scanning',
 
   // Simulatoren
   'Automation simulators': 'Automatisierungs-Simulatoren',
