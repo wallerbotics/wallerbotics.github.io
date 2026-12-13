@@ -199,7 +199,7 @@ h2{font-size:clamp(30px,4vw,44px);font-weight:700;margin-top:10px}
 .card.wide:hover .thumb img{transform:none}
 .card.wide .sub:hover .thumb img{transform:scale(1.035)}
 .sub-body{display:flex;flex-direction:column;flex:1;padding:20px 22px 22px}
-.sub h4{font:700 23px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em}
+.sub h4{font:700 23px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin-top:8px}
 .sub h4 a{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .35s var(--ease)}
 .sub h4 a:hover{background-size:100% 2px}
 .card.wide .kicker{color:var(--accent)}

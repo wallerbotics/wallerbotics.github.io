@@ -1,4 +1,4 @@
-import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=19';
+import { FILTERS, FEATURED, BENCH, GH_BASE } from './data.js?v=20';
 import { DE } from './de.js?v=3';
 
 const STRINGS = {
@@ -96,6 +96,7 @@ function labsCard(p) {
   const sub = (x) => `<div class="sub" style="--accent:${x.accent}">
       <a class="thumb" href="${x.site}" tabindex="-1" aria-hidden="true"><img src="${x.img}" alt="" loading="lazy" width="960" height="504"></a>
       <div class="sub-body">
+        <div class="meta"><span class="year">${x.year}</span></div>
         <h4><a href="${x.site}">${esc(L(x.title))}</a></h4>
         <p class="kicker">${esc(L(x.kicker))}</p>
         <p class="desc">${esc(L(x.desc))}</p>
