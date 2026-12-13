@@ -61,12 +61,12 @@ export const FEATURED = [
     site: 'https://transmaxx-ec1a8.web.app/', code: null,
   },
   {
-    id: 'labs', year: '2026', cats: ['automation'], accent: '#ffb200', wide: true,
+    id: 'labs', year: '2023–2024', cats: ['automation'], accent: '#ffb200', wide: true,
     title: ['Automation simulators', 'Simuladores de automatización'],
     kicker: ['PLC ladder and PIC Assembly, running live', 'Ladder de PLC y Assembly de PIC, en vivo'],
     subs: [
       {
-        id: 'plc', img: 'img/plc.jpg?v=2', accent: '#ffb200',
+        id: 'plc', year: '2024', img: 'img/plc.jpg?v=2', accent: '#ffb200',
         title: 'PLC Lab',
         kicker: ['IDEC and Siemens simulator', 'Simulador IDEC y Siemens'],
         desc: [
@@ -81,7 +81,7 @@ export const FEATURED = [
         ],
       },
       {
-        id: 'pic16', img: 'img/pic16.jpg?v=2', accent: '#2ee6a8',
+        id: 'pic16', year: '2023', img: 'img/pic16.jpg?v=2', accent: '#2ee6a8',
         title: 'PIC16 Lab',
         kicker: ['PIC16F84A assembler and simulator', 'Ensamblador y simulador del PIC16F84A'],
         desc: [
